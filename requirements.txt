@@ -7,3 +7,4 @@ seaborn
 Ipython
 python-multipart
 uvicorn
+fastapi
