@@ -6,3 +6,4 @@ joblib
 seaborn
 Ipython
 python-multipart
+uvicorn
